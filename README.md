@@ -55,5 +55,5 @@
 
 ### 06. Архивы чатов и паспорта контекста (`06-arhivy-chatov-i-pasporta/`)
 * [Актуальный паспорт контекста ](https://githubusercontent.com) — главный файл для старта нового чата.
-* [Архив чата №1](https://githubusercontent.com) — 25.10.2026 – 29.11.2026.
+* [Архив чата №1](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-arhivy-chatov-i-pasporta/Arhiv-chata-1.md) — 25.10.2026 – 29.11.2026.
 * [Архив чата №2](https://githubusercontent.com) — 30.11.2026 – 18.12.2026.
