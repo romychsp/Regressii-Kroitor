@@ -33,7 +33,16 @@
 * **Модуль 8** — Поиск корня. Исцеление. Признание ресурсов. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-8.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-8.md))
 * **Модуль 9 ч.1** — Работа с запросом. Структура сессии и особенности работы с клиентом. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-9-ch-1.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-9-ch-1.md))
 * **Модуль 9 ч.2** — Работа с тонкими запросами (триединство, нечеловеческие воплощения, обеты, контракты, сущности). ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-9-ch-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-9-ch-2.md))
-* **Модули 10–15** — Психосоматика и Тень *(ожидает загрузки)*
+* **Модуль 10** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 11** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 12 ч.1** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 12 ч.2** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 13 ч.1** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 13 ч.2** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 14 ч.1** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 14 ч.2** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 15 ч.1** — ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Модуль 15 ч.2** —  Психосоматика и Тень ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
 
 ### 02. Техники расслабления (`02-tehniki-rasslableniya/`)
 * **Белый свет и скафандр** — текст на старт сеанса *(ожидает загрузки)*
