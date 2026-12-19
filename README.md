@@ -16,7 +16,7 @@
 * [Вебинар Н. Зеленовой: Душа в ЖМЖ (в корне)](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Zelenova-dusha-v-ZMZ.md) — конспект вебинара и практика «Рождение души».
 * [Модуль 1](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-1.md) — Транс. Гипноз. Бессознательное.
 * [Модуль 2](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-2.md) — Активация каналов восприятия
-* [Модуль 3](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-3.md) — Принципиальная схема погружения.
+* [Модуль 3](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-3.md) — Принципиальная схема погружения.
 * [Модули 7–9: Терапия и поиск корня](https://githubusercontent.com) — тройственный ум, инстинкты, вторичные выгоды ЛИСС, 3 вопроса корня.
 * [Модули 10–15: Пакет «Гуру» и психосоматика](https://githubusercontent.com) — финансы, техника «Голос в голове», 18 психозащит, гендерная регрессия, Тень.
 
