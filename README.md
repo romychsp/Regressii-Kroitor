@@ -20,7 +20,7 @@
 * [Модуль 4 ч.1](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-4-ch-1.md) — Контекст. Фантазии и реальность. Инструменты транса. Как брать талант.
 * [Модуль 4 ч.2](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-4-ch-2.md) — Хорошие вопросы до сессии, перезапись, что делать, если попал в "молоко".
 * [Модуль 5](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-5.md) — Работа в трансе. Мужские и женские чакры. Кармические связи.
-* [Модуль 6](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-6.md) — Жизнь между жизнями. Карта устройства сознания.
+* [Модуль 6](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-6.md) — Жизнь между жизнями. Карта устройства сознания. [...](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-6.md)
 * [Модули 7–9: Терапия и поиск корня](https://githubusercontent.com) — тройственный ум, инстинкты, вторичные выгоды ЛИСС, 3 вопроса корня.
 * [Модули 10–15: Пакет «Гуру» и психосоматика](https://githubusercontent.com) — финансы, техника «Голос в голове», 18 психозащит, гендерная регрессия, Тень.
 
