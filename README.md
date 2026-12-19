@@ -12,8 +12,8 @@
 ## 📂 Карта библиотеки и практики
 
 ### 00. Регламент и кураторство (`00-reglament-i-angelstvo/`)
-* **Правила обучения** — нормативы сеансов и этика *(ожидает загрузки)*
-* **Регламент куратора** — обязанности и правила *(ожидает загрузки)*
+* **Правила обучения в ШР** — нормативы сеансов и этика ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md))
+* **Устав Ангела** — обязанности и правила ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Ustav-Angela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Ustav-Angela.md))
 * **Памятка клиенту** — подготовка и вопросы до сеанса *(ожидает загрузки)*
 * **Шаблоны для группы** — приглашения и формы отчётности *(ожидает загрузки)*
 
