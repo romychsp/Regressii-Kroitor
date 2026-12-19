@@ -14,7 +14,9 @@
 
 ### 01. База знаний: модули и вебинары (`01-baza-znaniy-moduli/`)
 * [Вебинар Н. Зеленовой: Душа в ЖМЖ (в корне)](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Zelenova-dusha-v-ZMZ.md) — конспект вебинара и практика «Рождение души».
-* [Модули 1–6: База, карма и ЖМЖ](https://githubusercontent.com) — ритмы мозга, каналы ВАКД, кармические связи, мир душ.
+* [Модуль 1](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-1.md) — Транс. Гипноз. Бессознательное.
+* [Модуль 2](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-2.md) — Активация каналов восприятия
+* [Модуль 3](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-3.md) — Принципиальная схема погружения.
 * [Модули 7–9: Терапия и поиск корня](https://githubusercontent.com) — тройственный ум, инстинкты, вторичные выгоды ЛИСС, 3 вопроса корня.
 * [Модули 10–15: Пакет «Гуру» и психосоматика](https://githubusercontent.com) — финансы, техника «Голос в голове», 18 психозащит, гендерная регрессия, Тень.
 
