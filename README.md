@@ -4,8 +4,8 @@
 
 ### ⚡ Диспетчерская чата (Паспорт и архивы)
 * **Актуальный паспорт контекста** — правила и точка старта ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/-00-pasporta-i-arhivy/Aktualniy-Pasport-Konteksta.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/-00-pasporta-i-arhivy/Aktualniy-Pasport-Konteksta.md))
-* **Архив чата №1** — период 25.10.2026 – 29.11.2026 ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
-* **Архив чата №2** — период 30.11.2026 – 18.12.2026 ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Архив чата №1** — период 25.10.2026 – 29.11.2026 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/-00-pasporta-i-arhivy/Arhiv-Chata-1.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/-00-pasporta-i-arhivy/Arhiv-Chata-1.md))
+* **Архив чата №2** — период 30.11.2026 – 18.12.2026 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/-00-pasporta-i-arhivy/Arhiv-Chata-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/-00-pasporta-i-arhivy/Arhiv-Chata-2.md))
 
 ---
 
