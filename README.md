@@ -15,6 +15,8 @@
 * **Правила обучения в ШР** — нормативы сеансов и этика ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md))
 * **Устав Ангела** — обязанности и правила ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Ustav-Angela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Ustav-Angela.md))
 * **Памятка клиенту** — подготовка и вопросы до сеанса *(ожидает загрузки)*
+* **Памятка о прохождении ГС у Ангела** — подготовка и вопросы до сеанса *(ожидает загрузки)*
+* **Памятка о прохождении ГС у Наставника** — подготовка и вопросы до сеанса *(ожидает загрузки)*
 * **Шаблоны для группы** — приглашения и формы отчётности *(ожидает загрузки)*
 
 ### 01. Теория: базовые модули (`01-baza-znaniy-moduli/`)
@@ -25,7 +27,12 @@
 * **Модуль 4 ч.2** — Хорошие вопросы до сессии, перезапись, что делать, если попал в "молоко". ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-4-ch-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-4-ch-2.md))
 * **Модуль 5** — Работа в трансе. Мужские и женские чакры. Кармические связи. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-5.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-5.md))
 * **Модуль 6** — Жизнь между жизнями. Карта устройства сознания. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-6.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-6.md))
-* **Модули 7–9** — Терапия и поиск корня *(ожидает загрузки)*
+* **Модуль 7 ч.1** — Инстинкты и вторичные выгоды. Терапийная работа внутри регрессии. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-7-ch-1.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-7-ch-1.md))
+* **Модуль 7 ч.2** — Кармический менеджмент. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-7-ch-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-7-ch-2.md))
+* **Модуль 7 рекомендации** — Краткая памятка ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-7-Rekomendatsii.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-7-Rekomendatsii.md))
+* **Модуль 8** — Поиск корня. Исцеление. Признание ресурсов. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-8.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-8.md))
+* **Модуль 9 ч.1** — Работа с запросом. Структура сессии и особенности работы с клиентом. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-9-ch-1.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-9-ch-1.md))
+* **Модуль 9 ч.2** — Работа с тонкими запросами (триединство, нечеловеческие воплощения, обеты, контракты, сущности). ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-9-ch-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-9-ch-2.md))
 * **Модули 10–15** — Психосоматика и Тень *(ожидает загрузки)*
 
 ### 02. Техники расслабления (`02-tehniki-rasslableniya/`)
