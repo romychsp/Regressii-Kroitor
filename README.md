@@ -13,10 +13,10 @@
 * [Шаблоны сообщений для МГ](https://githubusercontent.com) — приглашения на ГС, групповые созвоны и форма отчётов.
 
 ### 01. База знаний: модули и вебинары (`01-baza-znaniy-moduli/`)
-* [Вебинар Н. Зеленовой: Душа в ЖМЖ (в корне)](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Zelenova-dusha-v-ZMZ.md) — конспект вебинара и практика «Рождение души».
-* [Модуль 1](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-1.md) — Транс. Гипноз. Бессознательное.
-* [Модуль 2](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-2.md) — Активация каналов восприятия
-* [Модуль 3](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-3.md) — Принципиальная схема погружения.
+* [Вебинар Н. Зеленовой: Душа в ЖМЖ (в корне)](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Zelenova-dusha-v-ZMZ.md) — конспект вебинара и практика «Рождение души».
+* [Модуль 1](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-1.md) — Транс. Гипноз. Бессознательное.
+* [Модуль 2](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-2.md) — Активация каналов восприятия
+* [Модуль 3](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-3.md) — Принципиальная схема погружения.
 * [Модули 7–9: Терапия и поиск корня](https://githubusercontent.com) — тройственный ум, инстинкты, вторичные выгоды ЛИСС, 3 вопроса корня.
 * [Модули 10–15: Пакет «Гуру» и психосоматика](https://githubusercontent.com) — финансы, техника «Голос в голове», 18 психозащит, гендерная регрессия, Тень.
 
@@ -57,6 +57,6 @@
 * [Отчёты по сессиям и созвонам](https://githubusercontent.com) — сводка для таблицы учёта и отчёты Наставникам.
 
 ### 06. Архивы чатов и паспорта контекста (`06-arhivy-chatov-i-pasporta/`)
-* [Актуальный паспорт контекста ](https://github.com/romychsp/Regressii-Kroitor/blob/main/06-arhivy-chatov-i-pasporta/Aktualniy-Pasport-Konteksta.md) — главный файл для старта нового чата.
-* [Архив чата №1](https://github.com/romychsp/Regressii-Kroitor/blob/main/06-arhivy-chatov-i-pasporta/Arhiv-Chata-1.md) — 25.10.2026 – 29.11.2026.
-* [Архив чата №2](https://github.com/romychsp/Regressii-Kroitor/blob/main/06-arhivy-chatov-i-pasporta/Arhiv-Chata-2.md) — 30.11.2026 – 18.12.2026.
+* [Актуальный паспорт контекста ](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-arhivy-chatov-i-pasporta/Aktualniy-Pasport-Konteksta.md) — главный файл для старта нового чата.
+* [Архив чата №1](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-arhivy-chatov-i-pasporta/Arhiv-Chata-1.md) — 25.10.2026 – 29.11.2026.
+* [Архив чата №2](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-arhivy-chatov-i-pasporta/Arhiv-Chata-2.md) — 30.11.2026 – 18.12.2026.
