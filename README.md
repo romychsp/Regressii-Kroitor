@@ -59,6 +59,7 @@
 * **Расслабление «Скафандр» (старт)** — **Длинное:** полый скафандр, свет и якорь без выхода ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md))
 * **Удвоение расслабления** — углубление состояния *(ожидает загрузки)*
 * **Экспресс-расслабление** — быстрый вход через дыхание и тело *(ожидает загрузки)*
+* **Экспресс-расслабление (старт для НРП)** — проверка позы, отсечение шумов и дыхание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md) | [🤖 Raw](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md))
 
 **🧘 Тренировочные медитации (с паузой и выходом в «здесь и сейчас»):**
 * **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
