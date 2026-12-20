@@ -1,4 +1,4 @@
-[⬅️ Вернуться в оглавление библиотеки](../README.md)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
 
 # 🛡️ Поэтапное расслабление с защитой
 
@@ -81,4 +81,4 @@
 
 ---
 
-[⬅️ Вернуться в оглавление библиотеки](../README.md)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
