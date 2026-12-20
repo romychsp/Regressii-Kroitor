@@ -50,13 +50,19 @@
 * *Раздел для копий любимых техник*
 
 **1. Расслабление (`01-`):**
+
+**⚡ Рабочие скрипты (этап «Р» без выхода — стыкуются с наведением):**
 * **Поэтапное расслабление тела** — Короткое: с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
 * **Поэтапное расслабление с защитой** — Короткое: расслабление, покров света, безопасное место и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-S-Zashchitoy-I-Vyhodom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-S-Zashchitoy-I-Vyhodom.md))
 * **Волна расслабления** — Короткое: волна расслабления снизу вверх. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md))
-* **Глубокое расслабление со счётом** — счёт 10–1, золотая лестница и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md))
-* **Экспресс-расслабление** — быстрый вход через дыхание и тело *(ожидает загрузки)*
-* **Расслабление через тело и дыхание** — базовый вход *(ожидает загрузки)*
+* **Глубокое расслабление со счётом** — счёт 10–1, золотая лестница и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md))* 
+* **Расслабление «Скафандр» (старт)** — полый скафандр, свет и якорь без выхода ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md))
 * **Удвоение расслабления** — углубление состояния *(ожидает загрузки)*
+* **Экспресс-расслабление** — быстрый вход через дыхание и тело *(ожидает загрузки)*
+
+**🧘 Тренировочные медитации (с паузой и выходом в «здесь и сейчас»):**
+* **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
+* **Глубокое расслабление «Скафандр»** — дыхание, полый скафандр, свет, якорь и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md))
 
 **2. Наведение и переход (`02-`):**
 * **Наведение ВАКД** — работа через все каналы восприятия *(ожидает загрузки)*
