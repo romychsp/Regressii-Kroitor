@@ -50,8 +50,8 @@
 * *Раздел для копий любимых техник*
 
 **1. Расслабление (`01-`):**
-* **Короткое расслабление** — текст на старт сеанса *(ожидает загрузки)*
-* **Белый свет и скафандр** — текст на старт сеанса *(ожидает загрузки)*
+* **Поэтапное расслабление тела** — Короткое, с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
+* **Волна расслабления** — Короткое, волна расслабления снизу вверх. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md))
 * **Наведение ВАКД** — работа через все каналы восприятия *(ожидает загрузки)*
 * **Экспресс-наведение** — быстрый вход через дыхание и тело *(ожидает загрузки)*
 * **Расслабление через тело и дыхание** — базовый вход *(ожидает загрузки)*
