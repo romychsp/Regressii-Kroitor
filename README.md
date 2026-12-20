@@ -50,7 +50,8 @@
 * *Раздел для копий любимых техник*
 
 **1. Расслабление (`01-`):**
-* **Поэтапное расслабление тела** — Короткое, с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
+* **Поэтапное расслабление тела** — Короткое: с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
+* **Поэтапное расслабление с защитой** — Короткое: расслабление, покров света, безопасное место и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-S-Zashchitoy-I-Vyhodom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-S-Zashchitoy-I-Vyhodom.md))
 * **Волна расслабления** — Короткое, волна расслабления снизу вверх. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md))
 * **Наведение ВАКД** — работа через все каналы восприятия *(ожидает загрузки)*
 * **Экспресс-наведение** — быстрый вход через дыхание и тело *(ожидает загрузки)*
