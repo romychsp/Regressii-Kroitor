@@ -44,7 +44,7 @@
 * **Модуль 15 ч.1** — Стратегии работы с психосоматикой. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-15-ch-1.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-15-ch-1.md))
 * **Модуль 15 ч.2** — Как осознать свои ограничения. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/01-baza-znaniy-moduli/Modul-15-ch-2.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/01-baza-znaniy-moduli/Modul-15-ch-2.md))
 
-### 02. Техники расслабления (`02-tehniki-rasslableniya/`)
+### 02. Техники: расслабление, наведение, переход (РНП) (`02-tehniki-RNP/`)
 * **Белый свет и скафандр** — текст на старт сеанса *(ожидает загрузки)*
 * **Наведение ВАКД** — работа через все каналы восприятия *(ожидает загрузки)*
 * **Экспресс-наведение** — быстрый вход через дыхание и тело *(ожидает загрузки)*
