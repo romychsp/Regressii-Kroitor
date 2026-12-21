@@ -59,7 +59,6 @@
 * **Расслабление «Скафандр» (старт)** — **Длинное:** полый скафандр, свет и якорь без выхода ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md))
 * **Удвоение расслабления** — углубление состояния *(ожидает загрузки)*
 * **Экспресс-расслабление** — быстрый вход через дыхание и тело *(ожидает загрузки)*
-* **Экспресс-расслабление (старт для НРП)** — проверка позы, отсечение шумов и дыхание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md))
 
 **🧘 Тренировочные медитации (с паузой и выходом в «здесь и сейчас»):**
 * **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
@@ -73,6 +72,8 @@
 **3. Комплексные техники: РНП и НРП (03-):**
 * **Отшельник в пустыне (РНП целиком)** — ВАКД пустыни, встреча со старцем, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md))
 * **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md))
+
+* **Экспресс-расслабление (старт для НРП)** — проверка позы, отсечение шумов и дыхание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md))
 * **Дом с камином (НРП)** — ВАКД, кресло-качалка, волна тепла и переход через огонь ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md))
 * **Райский остров (НРП)** — ВАКД берега, волна света в лодке сверху вниз и причаливание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-NRP-Rayskiy-ostrov.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-NRP-Rayskiy-ostrov.md))
 
