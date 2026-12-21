@@ -72,7 +72,7 @@
 **3. Комплексные техники: РНП и НРП (03-):**
 * **Дом с камином (НРП)** — ВАКД, кресло-качалка, волна тепла и переход через огонь ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md))
 * **Отшельник в пустыне (РНП целиком)** — ВАКД пустыни, встреча со старцем, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md))
-* * **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-Vanna-S-Vodoy.md))
+* **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-Vanna-S-Vodoy.md))
 * **Экспресс-погружение** — быстрый вход *(ожидает загрузки)*
 
 **4. Энергетика и защита (`04-`):**
