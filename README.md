@@ -66,6 +66,7 @@
 * **Глубокое расслабление «Скафандр»** — дыхание, полый скафандр, свет, якорь и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md))
 
 **2. Наведение и переход (`02-`):**
+* **Поле со стеной (НП)** — луг (ВАКД), спуск на 10 ступеней и коридор дверей ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Pole-so-stenoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Pole-so-stenoy.md))
 * **Облако (НП)** — золотой кокон, безопасное место (ВАКД) и полёт на облаке ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Oblako.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Oblako.md))
 * **Метафоры перехода** — дверь, лифт, туннель, туман *(ожидает загрузки)*
 
