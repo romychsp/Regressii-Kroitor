@@ -73,6 +73,8 @@
 * **Отшельник в пустыне (РНП целиком)** — ВАКД пустыни, встреча со старцем, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md))
 * **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md))
 * **Лесное озеро (РНП целиком)** — дыхание, лесная тропа (ВАКД), лодка в тумане и причаливание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md))
+* **Погружение по М. Ньютону через ЖМЖ ( РНП целиком)** — отмотка через роды в ЖМЖ с выбором: вход в прошлую жизнь или работа в пространстве Души ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Po-Nyutonu-ZMZ.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Po-Nyutonu-ZMZ.md))
+
 
 
 
