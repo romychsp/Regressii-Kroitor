@@ -1,4 +1,4 @@
-⬅️ [Вернуться в оглавление библиотеки](https://github.com)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
 
 # 🧭 Этап 5.0. Вход в сцену и сопровождение в трансе
 
@@ -110,4 +110,4 @@
 
 ---
 
-⬅️ [Вернуться в оглавление библиотеки](https://github.com)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
