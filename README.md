@@ -10,15 +10,17 @@
 ---
 ## 📑 Быстрая навигация по библиотеке
 
+## 📑 Быстрая навигация по библиотеке
+
 * [⚡ Диспетчерская чата (Паспорт и архивы)](#-диспетчерская-чата-паспорт-и-архивы)
 * [00. Регламент и кураторство](#00-регламент-и-кураторство-00-reglament-i-angelstvo)
 * [01. Теория: базовые модули](#01-теория-базовые-модули-01-baza-znaniy-moduli)
 * [02. Техники: расслабление, наведение, переход (РНП)](#02-техники-расслабление-наведение-переход-рнп-02-tehniki-rnp)
-  * [⭐ Ходовые в работе (Золотой фонд)](#-ходовые-в-работе-золотой-фонд-00-)
-  * [1. Расслабление (рабочие и тренировочные)](#1-расслабление-01-)
-  * [2. Наведение и переход](#2-наведение-и-переход-02-)
-  * [3. Комплексные техники: РНП и НРП](#3-комплексные-техники-рнп-и-нрп-03-)
-  * [4. Энергетика и защита](#4-энергетика-и-защита-04-)
+  * [⭐ Ходовые в работе (Золотой фонд)](#-ходовые-в-работе-золотой-фонд-00)
+  * [1. Расслабление (рабочие и тренировочные)](#1-расслабление-01)
+  * [2. Наведение и переход](#2-наведение-и-переход-02)
+  * [3. Комплексные техники: РНП и НРП](#3-комплексные-техники-рнп-и-нрп-03)
+  * [4. Энергетика и защита](#4-энергетика-и-защита-04)
 * [03. Алгоритм и методички ведения](#03-алгоритм-и-методички-ведения-03-metodichki-vedeniya)
   * [I. Универсальный пошаговый план сеанса](#i-универсальный-пошаговый-план-сеанса)
   * [II. Методички по видам запросов (сценарные руководства)](#ii-методички-по-видам-запросов-сценарные-руководства)
@@ -71,7 +73,7 @@
 **⭐ Ходовые в работе (Золотой фонд `00-`):**
 * *Раздел для копий любимых техник*
 
-**1. Расслабление (`01-`):**
+#### 1. Расслабление (01-)
 
 **⚡ Рабочие скрипты (этап «Р» без выхода — стыкуются с наведением):**
 * **Поэтапное расслабление тела** — **Короткое:** с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
@@ -86,13 +88,13 @@
 * **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
 * **Глубокое расслабление «Скафандр»** — дыхание, полый скафандр, свет, якорь и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md))
 
-**2. Наведение и переход (`02-`):**
+#### 2. Наведение и переход (02-)
 * **Поле со стеной (НП)** — луг (ВАКД), спуск на 10 ступеней и коридор дверей ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Pole-so-stenoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Pole-so-stenoy.md))
 * **Храм в лесу (НП)** — сосновый лес (ВАКД), белый храм, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Hram-V-Lesy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Hram-V-Lesy.md))
 * **Облако (НП)** — золотой кокон, безопасное место (ВАКД) и полёт на облаке ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Oblako.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Oblako.md))
 * **Метафоры перехода** — дверь, лифт, туннель, туман *(ожидает загрузки)*
 
-**3. Комплексные техники: РНП и НРП (03-):**
+#### 3. Комплексные техники: РНП и НРП (03-)
 * **Отшельник в пустыне (РНП целиком)** — ВАКД пустыни, встреча со старцем, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md))
 * **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md))
 * **Лесное озеро (РНП целиком)** — дыхание, лесная тропа (ВАКД), лодка в тумане и причаливание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md))
@@ -108,13 +110,13 @@
 
 * **Экспресс-погружение** — быстрый вход *(ожидает загрузки)*
 
-**4. Энергетика и защита (`04-`):**
+#### 4. Энергетика и защита (04-)
 * **Напитка энергией и ресурсом** — восстановление и наполнение *(ожидает загрузки)*
 * **Постановка защиты** — энергетический контур для ведущего и клиента *(ожидает загрузки)*
 
 ### 03. Алгоритм и методички ведения (`03-metodichki-vedeniya/`)
 
-**I. Универсальный пошаговый план сеанса:**
+#### I. Универсальный пошаговый план сеанса
 * **1.0 Подготовка к сессии и вводный инструктаж** — чек-лист ведущего, варианты исхода и теория для клиента ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-01-Podgotovka.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-01-Podgotovka.md))
 * **2.0 Запрос и намерение** — размотка до эмоции и тела, правило 25/75, формулы, вопросы и спец-темы ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md))
 * **3.0 Инструктаж и 3.1 Обрыв связи** — чек-лист комфорта перед сессией, и скрипт выхода при сбое связи ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-03-Instruktazh.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-03-Instruktazh.md))
@@ -129,7 +131,7 @@
 * **Ошибки, погрешности и варианты нормы (таблица Школы)** — разбор типичных ошибок по всем этапам сессии и эталонные формулировки ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Oshibki-Pogreshnosti-I-Varianty-Normy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Oshibki-Pogreshnosti-I-Varianty-Normy.md))
 * **Личный конструктор сессии (гибкий план для Школы и клиентов)** — пошаговый сценарий, живые вопросы ведения, справочник 70 эмоций/инстинктов и спец-сценарии ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md))
 
-**II. Методички по видам запросов (сценарные руководства):**
+#### II. Методички по видам запросов (сценарные руководства)
 * **Противоположный пол** — 6 точек исследования *(ожидает загрузки)*
 * **Ресурсные воплощения** — выход на пик таланта *(ожидает загрузки)*
 * **Кармические отношения** — исток, сбой и расторжение обетов *(ожидает загрузки)*
@@ -143,12 +145,12 @@
 * **Формулы признания** — карточки фраз для демонстрации экрана *(ожидает загрузки)*
 
 ### 05. Личная практика: мои сеансы (`05-lichnaya-praktika/`)
-**Я веду (как регрессолог):**
+#### Я веду (как регрессолог)
 * **Пример анкеты клиента** — образец предварительного запроса *(ожидает загрузки)*
 * **Журнал проведённых сеансов** — протоколы и кейсы клиентов *(ожидает загрузки)*
 * **Отчёты по созвонам** — сводки для учёта и наставников *(ожидает загрузки)*
 
-**Я погружаюсь (мои сессии как клиента):**
+#### Я погружаюсь (мои сессии как клиента)
 * **Дневник личных погружений** — запросы, инсайты и проработки с напарниками *(ожидает загрузки)*
 * **Саморегрессии и практики** — записи самостоятельных погружений *(ожидает загрузки)*
 
