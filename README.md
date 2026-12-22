@@ -94,7 +94,7 @@
 
 **I. Универсальный пошаговый план сеанса:**
 * **1.0 Подготовка к сессии и вводный инструктаж** — чек-лист ведущего, варианты исхода и теория для клиента ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-01-Podgotovka.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-01-Podgotovka.md))
-* **2.0 Запрос** — сужение и точная запись намерения *(ожидает загрузки)*
+* **2.0 Запрос и намерение** — размотка до эмоции и тела, правило 25/75, формулы, вопросы и спец-темы ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md))
 * **3.0 Инструктаж** — безопасность, темп и стоп-слово *(ожидает загрузки)*
 * **3.1 Обрыв связи** — действия при сбое интернета *(ожидает загрузки)*
 * **4.0 РНП** — расслабление, наведение и переход *(ожидает загрузки)*
