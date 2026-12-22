@@ -95,8 +95,7 @@
 **I. Универсальный пошаговый план сеанса:**
 * **1.0 Подготовка к сессии и вводный инструктаж** — чек-лист ведущего, варианты исхода и теория для клиента ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-01-Podgotovka.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-01-Podgotovka.md))
 * **2.0 Запрос и намерение** — размотка до эмоции и тела, правило 25/75, формулы, вопросы и спец-темы ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-02-Zapros-Namerenie.md))
-* **3.0 Инструктаж** — безопасность, темп и стоп-слово *(ожидает загрузки)*
-* **3.1 Обрыв связи** — действия при сбое интернета *(ожидает загрузки)*
+* **3.0 Инструктаж и 3.1 Обрыв связи** — чек-лист комфорта перед сессией, и скрипт выхода при сбое связи ([📖 Читать](https://github.com) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-03-Instruktazh.md))
 * **4.0 РНП** — расслабление, наведение и переход *(ожидает загрузки)*
 * **5.0 Сопровождение** — открытые вопросы и выход из тумана *(ожидает загрузки)*
 * **5.1 ПЖ / не ПЖ** — движение от частного к общему *(ожидает загрузки)*
