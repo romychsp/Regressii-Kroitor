@@ -78,9 +78,7 @@
 * **Гармонизация чакр (РНП целиком)** — дыхание цветом по 7 чакрам, открытие канала и переход через чакру-отклик ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Chakry-Garmonizatsiya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Chakry-Garmonizatsiya.md))
 * **Погружение по М. Ньютону через ЖМЖ ( РНП целиком)** — отмотка через роды в ЖМЖ с выбором: вход в прошлую жизнь или работа в пространстве Души ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Po-Nyutonu-ZMZ.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Po-Nyutonu-ZMZ.md))
 *
-
-
-
+*
 * **Экспресс-расслабление (старт для НРП)** — проверка позы, отсечение шумов и дыхание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Ekspress-rasslablenie-start-NRP.md))
 * **Дом с камином (НРП)** — ВАКД, кресло-качалка, волна тепла и переход через огонь ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-NRP-Dom-S-Kaminom.md))
 * **Райский остров (НРП)** — ВАКД берега, волна света в лодке сверху вниз и причаливание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-NRP-Rayskiy-ostrov.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-NRP-Rayskiy-ostrov.md))
