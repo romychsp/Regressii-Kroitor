@@ -106,6 +106,7 @@
 * **9.0 Выход** — принятие изменений и заземление *(ожидает загрузки)*
 * **Правила хорошего ведения регрессии (регламент Школы)** — полный пошаговый стандарт от знакомства до выхода, ошибки и фишки ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Pravila-Horoshego-Vedeniya-Regressii.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Pravila-Horoshego-Vedeniya-Regressii.md))
 * **Ошибки, погрешности и варианты нормы (таблица Школы)** — разбор типичных ошибок по всем этапам сессии и эталонные формулировки ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Oshibki-Pogreshnosti-I-Varianty-Normy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Oshibki-Pogreshnosti-I-Varianty-Normy.md))
+* **Личный конструктор сессии (гибкий план для Школы и клиентов)** — пошаговый сценарий, живые вопросы ведения, справочник 70 эмоций/инстинктов и спец-сценарии ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md))
 
 **II. Методички по видам запросов (сценарные руководства):**
 * **Противоположный пол** — 6 точек исследования *(ожидает загрузки)*
