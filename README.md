@@ -16,11 +16,11 @@
 * [00. Регламент и кураторство](#00-регламент-и-кураторство-00-reglament-i-angelstvo)
 * [01. Теория: базовые модули](#01-теория-базовые-модули-01-baza-znaniy-moduli)
 * [02. Техники: расслабление, наведение, переход (РНП)](#02-техники-расслабление-наведение-переход-рнп-02-tehniki-rnp)
-  * [⭐ Ходовые в работе (Золотой фонд)](#-ходовые-в-работе-золотой-фонд-00)
-  * [1. Расслабление (рабочие и тренировочные)](#1-расслабление-01)
-  * [2. Наведение и переход](#2-наведение-и-переход-02)
-  * [3. Комплексные техники: РНП и НРП](#3-комплексные-техники-рнп-и-нрп-03)
-  * [4. Энергетика и защита](#4-энергетика-и-защита-04)
+  * [⭐ Ходовые в работе (Золотой фонд)](#-ходовые-в-работе-золотой-фонд)
+  * [1. Расслабление (рабочие и тренировочные)](#1-расслабление)
+  * [2. Наведение и переход](#2-наведение-и-переход)
+  * [3. Комплексные техники: РНП и НРП](#3-комплексные-техники-рнп-и-нрп)
+  * [4. Энергетика и защита](#4-энергетика-и-защита)
 * [03. Алгоритм и методички ведения](#03-алгоритм-и-методички-ведения-03-metodichki-vedeniya)
   * [I. Универсальный пошаговый план сеанса](#i-универсальный-пошаговый-план-сеанса)
   * [II. Методички по видам запросов (сценарные руководства)](#ii-методички-по-видам-запросов-сценарные-руководства)
@@ -70,10 +70,10 @@
 
 ### 02. Техники: расслабление, наведение, переход (РНП) (`02-tehniki-RNP/`)
 
-**⭐ Ходовые в работе (Золотой фонд `00-`):**
+#### ⭐ Ходовые в работе (Золотой фонд)
 * *Раздел для копий любимых техник*
 
-#### 1. Расслабление (01-)
+#### 1. Расслабление
 
 **⚡ Рабочие скрипты (этап «Р» без выхода — стыкуются с наведением):**
 * **Поэтапное расслабление тела** — **Короткое:** с образом воды / потеря веса тела ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Poetapnoye-Rasslableniye-Tela.md))
@@ -88,13 +88,13 @@
 * **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
 * **Глубокое расслабление «Скафандр»** — дыхание, полый скафандр, свет, якорь и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md))
 
-#### 2. Наведение и переход (02-)
+#### 2. Наведение и переход
 * **Поле со стеной (НП)** — луг (ВАКД), спуск на 10 ступеней и коридор дверей ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Pole-so-stenoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Pole-so-stenoy.md))
 * **Храм в лесу (НП)** — сосновый лес (ВАКД), белый храм, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Hram-V-Lesy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Hram-V-Lesy.md))
 * **Облако (НП)** — золотой кокон, безопасное место (ВАКД) и полёт на облаке ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/02-Oblako.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/02-Oblako.md))
 * **Метафоры перехода** — дверь, лифт, туннель, туман *(ожидает загрузки)*
 
-#### 3. Комплексные техники: РНП и НРП (03-)
+#### 3. Комплексные техники: РНП и НРП
 * **Отшельник в пустыне (РНП целиком)** — ВАКД пустыни, встреча со старцем, пустота и переход на счёт 3 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Otshelnik-V-Pustyne.md))
 * **Погружение в ванну с водой (РНП целиком)** — для дигиталов, волна тепла, покачивание и счёт 1–5 ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Vanna-S-Vodoy.md))
 * **Лесное озеро (РНП целиком)** — дыхание, лесная тропа (ВАКД), лодка в тумане и причаливание ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/03-RNP-Lesnoye-ozero.md))
@@ -110,7 +110,7 @@
 
 * **Экспресс-погружение** — быстрый вход *(ожидает загрузки)*
 
-#### 4. Энергетика и защита (04-)
+#### 4. Энергетика и защита
 * **Напитка энергией и ресурсом** — восстановление и наполнение *(ожидает загрузки)*
 * **Постановка защиты** — энергетический контур для ведущего и клиента *(ожидает загрузки)*
 
