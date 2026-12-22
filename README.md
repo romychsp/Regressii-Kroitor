@@ -93,7 +93,7 @@
 ### 03. Алгоритм и методички ведения (`03-metodichki-vedeniya/`)
 
 **I. Универсальный пошаговый план сеанса:**
-* **1.0 Подготовка к сессии и вводный инструктаж** — чек-лист ведущего, варианты исхода и теория для клиента ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/01-Podgotovka.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/01-Podgotovka.md))
+* **1.0 Подготовка к сессии и вводный инструктаж** — чек-лист ведущего, варианты исхода и теория для клиента ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-01-Podgotovka.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-01-Podgotovka.md))
 * **2.0 Запрос** — сужение и точная запись намерения *(ожидает загрузки)*
 * **3.0 Инструктаж** — безопасность, темп и стоп-слово *(ожидает загрузки)*
 * **3.1 Обрыв связи** — действия при сбое интернета *(ожидает загрузки)*
