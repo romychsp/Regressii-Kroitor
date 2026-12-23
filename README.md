@@ -158,7 +158,7 @@
 
 ### 06. Вебинары и практики (`06-vebinary-i-praktiki/`)
 * **Вебинар Н. Зеленовой: Душа в ЖМЖ** — конспект и практика ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
-* **Практика: Фантазия и реальность (4.1.2)** — упражнение с тремя окнами ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com))
+* **Практика: Отличие фантазии от реальности (4.1.2) — «Три окна»** — конспект занятия и разбор 4 режимов ума ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/06-vebinary-i-praktiki/Otlichie-Fantazii-Ot-Realnosti.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-vebinary-i-praktiki/Otlichie-Fantazii-Ot-Realnosti.md) | [🎬 Видео](https://www.youtube.com/watch?v=EOHI3cuHBBc))
 
 ### 07. Показательные регрессии (`07-pokazatelnye-regressii/`)
 * **Показательная регрессия №1 (Модуль 3): [Тема сеанса]** — разбор и стенограмма ([📖 Читать](https://github.com) | [🤖 Raw](https://githubusercontent.com) | [🎬 Видео](https://youtu.be))
