@@ -88,6 +88,7 @@
 
 **🧘 Тренировочные медитации (с паузой и выходом в «здесь и сейчас»):**
 * **Активация каналов восприятия (ВАКД)** — медитация-тренажёр памяти (звуки, тело, утро, завтрак, вчерашний день) ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-Na-Aktivatsiyu-Kanalov-Vospriyatiya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-Na-Aktivatsiyu-Kanalov-Vospriyatiya.md))
+* **Медитация «Три окна» Отличие фантазии от реальности (тренировочная)** — калибровка памяти, воображения и фантазии (15 мин) ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-Otlichie-Fantazii-Ot-Realnosti.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-Otlichie-Fantazii-Ot-Realnosti.md))
 * **Медитация для расслабления** — дыхание, волна, пауза и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Meditatsiya-dlya-rasslableniya.md))
 * **Глубокое расслабление «Скафандр»** — дыхание, полый скафандр, свет, якорь и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/Glubokoe-Rasslablenie-Skafandr.md))
 
