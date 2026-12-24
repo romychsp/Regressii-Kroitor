@@ -1,4 +1,4 @@
-⬅️ [Вернуться в оглавление библиотеки](https://github.com)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
 
 # 📩 Памятка клиенту и студенту перед сеансом регрессии
 
@@ -46,4 +46,4 @@
 
 ---
 
-⬅️ [Вернуться в оглавление библиотеки](https://github.com)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
