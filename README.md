@@ -38,7 +38,7 @@
 ### 00. Регламент и кураторство (`00-reglament-i-angelstvo/`)
 * **Правила обучения в ШР** — нормативы сеансов и этика ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md))
 * **Устав Ангела** — обязанности и правила ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Ustav-Angela.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Ustav-Angela.md))
-* **Памятка клиенту** — подготовка и вопросы до сеанса *(ожидает загрузки)*
+* **Памятка клиенту / студенту перед сессией** — подготовка пространства, условия погружения, чего ожидать и 4 вопроса на настройку ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/00-reglament-i-angelstvo/Pamyatka-Klientu.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/00-reglament-i-angelstvo/Pamyatka-Klientu.md))
 * **Памятка о прохождении ГС у Ангела** — подготовка и вопросы до сеанса *(ожидает загрузки)*
 * **Памятка о прохождении ГС у Наставника** — подготовка и вопросы до сеанса *(ожидает загрузки)*
 * **Шаблоны для группы** — приглашения и формы отчётности *(ожидает загрузки)*
