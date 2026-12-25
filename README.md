@@ -83,7 +83,7 @@
 * **Волна расслабления** — **Короткое:** волна расслабления снизу вверх. ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Volna-rasslableniya-snizu-vverh.md))
 * **Глубокое расслабление со счётом** — **Длинное:** счёт 10–1, золотая лестница и выход ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Glubokoe-rasslablenie-so-schetom.md))* 
 * **Расслабление «Скафандр» (старт)** — **Длинное:** полый скафандр, свет и якорь без выхода ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/02-tehniki-RNP/01-Rasslablenie-Skafandr-Start.md))
-* **Удвоение расслабления** — углубление состояния *(ожидает загрузки)*
+* **Удвоение расслабления (по шкале + поток света)** — 3 цикла удвоения на выдохе и защита в потоке белого света (для логиков и опытных) ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Udvoenie-rasslableniya.md) | [🤖 Raw](https://github.com/romychsp/Regressii-Kroitor/blob/main/02-tehniki-RNP/01-Udvoenie-rasslableniya.md))
 * **Экспресс-расслабление** — быстрый вход через дыхание и тело *(ожидает загрузки)*
 
 **🧘 Тренировочные медитации (с паузой и выходом в «здесь и сейчас»):**
