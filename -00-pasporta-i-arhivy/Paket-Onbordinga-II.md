@@ -1,4 +1,4 @@
-⬅️ [Вернуться в оглавление библиотеки](../README.md)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
 
 # 🚀 Пакет быстрого обучения (онбординга) нового чата ИИ
 
@@ -103,4 +103,4 @@
 
 ---
 
-⬅️ [Вернуться в оглавление библиотеки](../README.md)
+⬅️ [Вернуться в оглавление библиотеки](https://github.com/romychsp/Regressii-Kroitor/blob/main/README.md)
