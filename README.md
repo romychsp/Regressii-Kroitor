@@ -162,5 +162,7 @@
 * **Практика: Отличие фантазии от реальности (4.1.2) — «Три окна»** — конспект занятия и разбор 4 режимов ума ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/06-vebinary-i-praktiki/Otlichie-Fantazii-Ot-Realnosti.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/06-vebinary-i-praktiki/Otlichie-Fantazii-Ot-Realnosti.md) | [🎬 Видео](https://www.youtube.com/watch?v=EOHI3cuHBBc))
 
 ### 07. Показательные регрессии (`07-pokazatelnye-regressii/`)
-* **Показательная регрессия №1 (Модуль 3): Противоположный пол и самооценка (Удвоение расслабления)** — разбор и ключевые диалоги ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/07-pokazatelnye-regressii/01-PR-1-Modul-3.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/07-pokazatelnye-regressii/01-PR-1-Modul-3.md) | [🎬 Видео](https://youtu.be/H6_z9hhYEwM))
-* **Показательная регрессия №2 (Модуль 4): [Тема сеанса]** — разбор и стенограмма *(ожидает загрузки)*
+* **Показательная регрессия №1 (Модуль 3): Противоположный пол и самооценка (Удвоение расслабления)** — разбор и ключевые диалоги ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/07-pokazatelnye-regressii/01-PR-1-Modul-3-Muzhskoye-Voploshcheniye.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/07-pokazatelnye-regressii/01-PR-1-Modul-3-Muzhskoye-Voploshcheniye.md) | [🎬 Видео](https://youtu.be/H6_z9hhYEwM))
+* **Показательная регрессия №2 (Модуль 3): Мужское воплощение и сила воли (Военачальник)** — разбор, фишки и полный транскрипт ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/07-pokazatelnye-regressii/02-PR-2-Modul-3-Muzhskoye-Voploshcheniye.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/07-pokazatelnye-regressii/02-PR-2-Modul-3-Muzhskoye-Voploshcheniye.md) | [🎬 Видео](https://youtu.be/zk6pTk2WrAo))
+
+
