@@ -4,7 +4,7 @@
 
 > **Памятка для ИИ при старте нового чата:**  
 > Базовый префикс для формирования полных `raw`-ссылок репозитория:  
-> `https://githubusercontent.com`  
+> `https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/.`  
 > (Добавь этот префикс перед любым путём из пакетов ниже, если нужно выдать пользователю полную ссылку для загрузки в чат).
 
 ---
@@ -21,7 +21,7 @@
 
 ## 📦 Пакет 1. Регламент, кураторство и стандарты Школы
 *Когда нужно отвечать на вопросы учеников, сверяться с правилами Школы, готовить памятки или созвоны:*
-* `-00-pasporta-i-arhivy/Aktualniy-Pasport-Konteksta-1.md`
+* `-00-pasporta-i-arhivy/Aktualniy-Pasport-Konteksta-2.md`
 * `00-reglament-i-angelstvo/Pravila-Obucheniya-V-ShR.md`
 * `00-reglament-i-angelstvo/Ustav-Angela.md`
 * `00-reglament-i-angelstvo/Pamyatka-Klientu.md`
