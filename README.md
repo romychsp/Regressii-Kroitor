@@ -136,7 +136,7 @@
 * **Личный конструктор сессии (гибкий план для Школы и клиентов)** — пошаговый сценарий, живые вопросы ведения, справочник 70 эмоций/инстинктов и спец-сценарии ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/I-Lichnyy-Konstruktor-Sessii.md))
 
 #### II. Методички по видам запросов (сценарные руководства)
-* **Противоположный пол** — 6 точек исследования *(ожидает загрузки)*
+1. **1.0 Погружение в противоположный пол (Модуль 3)** — полный сценарий сессии (6 точек ДЗ, мужские и женские маркеры, обход сопротивления, стабилизация и наложение тел) ([📖 Читать](https://github.com/romychsp/Regressii-Kroitor/blob/main/03-metodichki-vedeniya/II-01-Protivopolozhnyy-Pol.md) | [🤖 Raw](https://raw.githubusercontent.com/romychsp/Regressii-Kroitor/refs/heads/main/03-metodichki-vedeniya/II-01-Protivopolozhnyy-Pol.md))
 * **Ресурсные воплощения** — выход на пик таланта *(ожидает загрузки)*
 * **Кармические отношения** — исток, сбой и расторжение обетов *(ожидает загрузки)*
 * **Путешествие в ЖМЖ** — пространства и библиотека навыков *(ожидает загрузки)*
